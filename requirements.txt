@@ -1,0 +1,9 @@
+opencv-python
+mediapipe
+facial_recognition
+numpy
+scipy
+cryptography
+customtkinter
+pyautogui
+argparse
